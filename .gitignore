@@ -1,0 +1,23 @@
+# Binaires lourds — hors git (vidéos + PNG originaux)
+photos-previous/
+photos/**/*.mp4
+photos/**/*.mov
+photos/**/*.avi
+photos/projet1/*.png
+photos/projet2/*.png
+photos/projet3/*.png
+photos/*/edits/*.png
+photos/*/photo_caroussel/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Serveur local
+__pycache__/

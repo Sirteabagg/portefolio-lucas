@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucas — Photographie Automobile</title>
+  <meta name="description" content="Portfolio de photographie automobile premium. Rassemblements, circuits, lumière naturelle.">
+
+  <link rel="preload" as="image" href="photos/DSC06750.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:opsz,wght@9..40,300;9..40,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav" aria-label="Navigation principale">
+    <a href="#" class="nav__logo">L.</a>
+    <div class="nav__links">
+      <a href="gallery.html" class="nav__link">Galerie</a>
+      <a href="#about" class="nav__link">About</a>
+      <a href="#contact" class="nav__link">Contact</a>
+    </div>
+    <button class="nav__toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav-mobile" id="navMobile" aria-hidden="true">
+    <a href="#about"   class="nav-mobile__link">About</a>
+    <a href="#contact" class="nav-mobile__link">Contact</a>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       SCENE 1 — HERO
+       100vh, image scale parallax, titre qui disparaît
+  ════════════════════════════════════ -->
+  <section class="scene hero" id="hero">
+    <div class="hero__media">
+      <img src="photos/DSC06750.png"
+           alt="Porsche Panamera noire devant des ruines médiévales, sur prairie"
+           width="6020" height="4024"
+           fetchpriority="high">
+    </div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Portfolio</p>
+      <h1 class="hero__title">Automobiles.<br>Terrain.<br>Lumière.</h1>
+      <p class="hero__sub">Lucas — Photographie</p>
+    </div>
+    <a href="#scene-clip" class="hero__scroll" aria-label="Défiler vers les photos">
+      <span class="hero__scroll-bar" aria-hidden="true"></span>
+    </a>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SCENE 2 — CLIP REVEAL
+       250vh · sticky 100vh · travel 150vh
+       Texte à gauche, image révélée en wipe horizontal
+  ════════════════════════════════════ -->
+  <section class="scene scene--clip" id="scene-clip">
+    <div class="clip__sticky">
+      <div class="clip__text">
+        <p class="clip__label">Présence</p>
+        <p class="clip__quote">La forme<br>avant la vitesse.</p>
+        <p class="clip__body">Porsche 911. Prairie verte.<br>Lumière de milieu de matinée.</p>
+      </div>
+      <div class="clip__image" aria-hidden="true">
+        <img src="photos/DSC06763.png"
+             alt="Porsche 911 noire vue de face, cadrage serré sur l'avant"
+             loading="lazy"
+             width="3879" height="5803">
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SCENE 3 — WIPE VERTICAL
+       300vh · sticky 100vh · travel 200vh
+       Image A remplacée par Image B qui remonte du bas
+  ════════════════════════════════════ -->
+  <section class="scene scene--wipe" id="scene-wipe">
+    <div class="wipe__sticky">
+      <div class="wipe__layer wipe__layer--a">
+        <img src="photos/DSC06810.png"
+             alt="Porsche 996 Cabriolet noire devant des ruines médiévales"
+             loading="lazy"
+             width="6020" height="4024">
+        <div class="wipe__caption wipe__caption--a" aria-hidden="true">
+          <span>Porsche 996 — Domaine</span>
+        </div>
+      </div>
+      <div class="wipe__layer wipe__layer--b">
+        <img src="photos/DSC06779.png"
+             alt="Porsche 964 bleu nuit, profil classique — rassemblement"
+             loading="lazy"
+             width="6020" height="4024">
+        <div class="wipe__caption wipe__caption--b" aria-hidden="true">
+          <span>964 Carrera — Bleu nuit</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SCENE 4 — INTERLUDE TEXTE
+       100vh · texte centré, apparaît et disparaît
+  ════════════════════════════════════ -->
+  <section class="scene scene--interlude" id="scene-interlude">
+    <div class="interlude__inner">
+      <span class="interlude__rule" aria-hidden="true"></span>
+      <p class="interlude__text">Carmine Red.<br>911 GT3. Juin 2024.</p>
+      <span class="interlude__rule" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SCENE 5 — SÉQUENCE ÉPINGLÉE
+       400vh · sticky 100vh · travel 300vh
+       3 photos GT3 rouge, crossfade au scroll
+  ════════════════════════════════════ -->
+  <section class="scene scene--seq" id="scene-seq">
+    <div class="seq__sticky">
+
+      <div class="seq__frame seq__frame--1">
+        <img src="photos/DSC06820.png"
+             alt="Porsche 911 GT3 rouge vue de face, prairie verte"
+             loading="lazy"
+             width="6020" height="4024">
+        <div class="seq__caption" aria-hidden="true">
+          <span class="seq__num">I</span>
+          <span class="seq__label">Face</span>
+        </div>
+      </div>
+
+      <div class="seq__frame seq__frame--2">
+        <img src="photos/DSC06828.png"
+             alt="Phare de Porsche 911 GT3 rouge — reflets irisés, détail artistique"
+             loading="lazy"
+             width="4024" height="6020">
+        <div class="seq__caption" aria-hidden="true">
+          <span class="seq__num">II</span>
+          <span class="seq__label">Optique</span>
+        </div>
+      </div>
+
+      <div class="seq__frame seq__frame--3">
+        <img src="photos/DSC06821.png"
+             alt="Porsche 911 GT3 rouge — profil, flanc tendu"
+             loading="lazy"
+             width="6020" height="4024">
+        <div class="seq__caption" aria-hidden="true">
+          <span class="seq__num">III</span>
+          <span class="seq__label">Profil</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SCENE 6 — SPLIT + ABOUT
+       min-height 100vh · deux colonnes
+       Gauche : portrait 964 | Droite : Panamera + texte about
+  ════════════════════════════════════ -->
+  <section class="scene scene--split" id="about">
+    <div class="split__col split__col--left">
+      <img src="photos/DSC06796.png"
+           alt="Deux Porsche noires sur prairie — rassemblement automobile"
+           loading="lazy"
+           width="4024" height="6020">
+    </div>
+    <div class="split__col split__col--right">
+      <img src="photos/DSC06805.png"
+           alt="Porsche Panamera et 996 dos à dos, forêt en fond"
+           loading="lazy"
+           width="6020" height="4024">
+      <div class="split__about">
+        <p class="split__about-label">À propos</p>
+        <p class="split__about-text">
+          Photographe autodidacte basé en France. Rassemblements, circuits, événements privés. Lumière naturelle, cadres serrés, sobriété.
+        </p>
+        <p class="split__about-text">
+          Chaque voiture a une histoire. Mon travail consiste à la révéler sans la raconter.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       SCENE 7 — CLASSIQUE
+       200vh · sticky 100vh · parallax léger
+       Mercedes SL — sortie épilogue
+  ════════════════════════════════════ -->
+  <section class="scene scene--classic" id="scene-classic">
+    <div class="classic__sticky">
+      <div class="classic__media">
+        <img src="photos/DSC06631.png"
+             alt="Mercedes-Benz SL cabriolet bleu nuit classique — vue de face"
+             loading="lazy"
+             width="5295" height="3539">
+      </div>
+      <div class="classic__overlay" aria-hidden="true"></div>
+      <div class="classic__text">
+        <p class="classic__label">Héritage</p>
+        <p class="classic__name">Mercedes SL</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       CONTACT
+  ════════════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+      <p class="contact__pre">Une collaboration&nbsp;? Une commande&nbsp;?</p>
+      <a href="mailto:lucas@exemple.fr" class="contact__email">lucas@exemple.fr</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>Lucas — Photographie</span>
+    <span>© 2024</span>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo en plein écran" aria-hidden="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Fermer">&#x2715;</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="">
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
